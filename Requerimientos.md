@@ -1,0 +1,7 @@
+| Código | Descripción | Usuario Funcional |
+| - | - | - |
+| Rq 01 | El programa permite agregar una bicicleta en uno de los espacios disponibles del parqueadero identificándola con el nombre del dueño, número de cédula del dueño, número serial de la bicicleta y el color | @Vinni |
+| Rq 02 | El programa permite registrar hasta un máximo de 20 cupos. Cuando se retire una bicicleta, el sistema actualizará el cupo a disponible y dejará registrar otra bicicleta para que pueda ocupar ese cupo vacío | @Vinni |
+| Rq 03 | El programa calcula el valor a cobrar al momento de ingresar la cédula del dueño (cada minuto vale 1000) preguntandole los métodos de pago y el servidor debe elegir el método a pagar por el usuario/dueño
+| Rq 04 | El programa pide al momento de cobrarle el dueño su número de cédula, la cuál será utilizada para ver en el programa cuanto tiempo se demoro y cuanto debe pagar por su permanencia | @Vinni |
+| Rq 05 | El programa siempre debe dejar la opción de observar el reporte diario del parqueadero, donde se pueden visualizar las ganancias obtenidas en el día y cuantas bicicletas han sido retiradas y/o cobradas. Además, en la primera visual siempre esta el estado actual del parqueadero, si se desea ver el estado actual del parqueadero y no está en la visual principal, se hace click en el botón de Estado Del Parqueadero
