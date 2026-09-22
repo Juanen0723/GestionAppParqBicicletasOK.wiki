@@ -1,1 +1,1 @@
-<img width="1115" height="930" alt="Diagramas UML Programa Bicicletas (1)" src="https://github.com/user-attachments/assets/83b85272-8310-4659-bdbb-813e5c9968f9" />
+<img width="1329" height="1040" alt="Diagramas UML Programa Bicicletas (2)" src="https://github.com/user-attachments/assets/b355332a-313b-4c65-afa9-35c4b4121c81" />
